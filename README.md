@@ -56,6 +56,12 @@ inflated claims. SQLite is the tested zero-install default; SQL Server
 T-SQL scripts are included for SSMS practice. Run them, check the
 numbers, read the code.
 
+## Interview preparation
+
+I maintain [Data Engineering Interview Q&A](https://github.com/waghsudhir007/data-engineering-interview-qna) —
+68 junior data engineering questions that are actually asked, each with a
+short spoken English answer and a Roman Hindi meaning. Free to share.
+
 ## Education & certifications
 
 - B.A. — YCMOU, Nashik (2015)
